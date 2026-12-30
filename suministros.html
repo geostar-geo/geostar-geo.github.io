@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GeoStar Suministros: oficina, cómputo, mobiliario y aseo</title>
+    <meta name="description" content="Arme su pedido de cómputo, papelería, mobiliario, aseo y cafetería y solicite la cotización. Suministros para entidades públicas y empresas. GEOSTAR INGENIERÍA S.A.S.">
+    <meta name="theme-color" content="#141F52">
+    <link rel="canonical" href="https://geostar.com.co/suministros">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GeoStar Suministros">
+    <meta property="og:description" content="Arme su pedido de cómputo, papelería, mobiliario, aseo y cafetería y solicite la cotización.">
+    <meta property="og:url" content="https://geostar.com.co/suministros">
+    <meta property="og:image" content="https://geostar.com.co/img/geo.png">
+    <link rel="icon" type="image/webp" href="img/geostar_emblema.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root { --navy: #141F52; --blue: #0A6BB0; --orange: #F7740C; --mist: #EDF3F9; --line: #C9D6E4; --soft: #4B587F; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+        body { font: 400 1rem/1.5 'Archivo', Arial, sans-serif; color: var(--navy); background: #fff; }
+        [hidden] { display: none !important; }
+        .wrap { width: min(92%, 1320px); margin: 0 auto; }
+        a { color: inherit; }
+        :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+        h1, h2 { font-stretch: 88%; font-weight: 750; letter-spacing: -0.02em; line-height: 1.02; text-wrap: balance; }
+        h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); }
+
+        header { background: #fff; position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); }
+        header .wrap { display: flex; align-items: center; gap: 2.2rem; min-height: 78px; }
+        .brand { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; margin-right: auto; }
+        .brand img { height: 50px; width: auto; display: block; }
+        .brand b { display: block; font-size: 1.35rem; font-weight: 750; font-stretch: 90%; line-height: 1.1; }
+        .brand span span { font-size: 0.82rem; color: var(--soft); }
+        nav { display: flex; gap: 1.8rem; }
+        nav a { text-decoration: none; font-weight: 550; }
+        nav a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 5px; }
+
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 48px; padding: 0 1.4rem; font: 650 1rem 'Archivo', Arial, sans-serif; text-decoration: none; cursor: pointer; border: 2px solid var(--navy); background: transparent; color: var(--navy); border-radius: 4px; }
+        .btn:hover { background: var(--navy); color: #fff; }
+        .btn.go { background: var(--orange); border-color: var(--orange); }
+        .btn.go:hover { background: #FF8F33; border-color: #FF8F33; color: var(--navy); }
+
+        .hero { background: var(--mist); overflow: hidden; }
+        .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: center; gap: 2rem; }
+        .hero-text { padding: 4rem 0; }
+        h1 { font-size: clamp(2.7rem, 5.3vw, 4.7rem); }
+        .hero p { font-size: 1.2rem; color: var(--soft); max-width: 33em; margin: 1.3rem 0 2rem; }
+        .art { width: 100%; height: auto; display: block; margin: 1.5rem 0; }
+        .search { position: relative; max-width: 520px; }
+        .search i { position: absolute; left: 1.1rem; top: 50%; transform: translateY(-50%); color: var(--blue); }
+        .search input { width: 100%; height: 60px; padding: 0 1rem 0 3rem; font: 500 1.1rem 'Archivo', Arial, sans-serif; color: var(--navy); background: #fff; border: 2px solid var(--navy); border-radius: 4px; }
+        ::placeholder { color: #66728F; opacity: 1; }
+
+        .shop { padding: 4rem 0 5rem; }
+        .shop > .wrap { display: grid; grid-template-columns: 200px minmax(0, 1fr) 350px; gap: 2.8rem; align-items: start; }
+        .shop-head { grid-column: 1 / -1; }
+        .shop-head p { color: var(--soft); margin-top: 0.7rem; max-width: 42em; }
+        .cats { list-style: none; position: sticky; top: 104px; }
+        .cats a { display: flex; align-items: center; gap: 0.7rem; padding: 0.65rem 0; text-decoration: none; font-weight: 550; line-height: 1.2; }
+        .cats i { width: 1.4em; text-align: center; color: var(--blue); }
+        .cats a:hover { color: var(--blue); }
+
+        .cat { margin-bottom: 2.8rem; }
+        .cat h3 { font-size: 1.35rem; font-weight: 700; font-stretch: 92%; padding-bottom: 0.7rem; border-bottom: 3px solid var(--navy); }
+        .cat h3 i { color: var(--orange); margin-right: 0.7rem; }
+        .cat ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; }
+        .item { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; min-height: 68px; border-bottom: 1px solid var(--line); }
+        .name { font-weight: 550; line-height: 1.25; }
+        .name small { display: block; font-size: 0.85rem; font-weight: 400; color: var(--soft); }
+        .qty { display: flex; flex: none; }
+        .qty button, .qty input { height: 44px; font: 600 0.95rem 'Archivo', Arial, sans-serif; color: var(--navy); border: 1.5px solid var(--navy); background: #fff; }
+        .qty button { min-width: 44px; padding: 0 0.8rem; cursor: pointer; border-radius: 4px; }
+        .qty button:hover { background: var(--navy); color: #fff; }
+        .item.on .less { border-radius: 4px 0 0 4px; border-right: 0; }
+        .item.on .more { border-radius: 0 4px 4px 0; border-left: 0; background: var(--orange); }
+        .item.on .more:hover { color: var(--navy); background: #FF8F33; }
+        .qty input { width: 54px; text-align: center; border-radius: 0; appearance: textfield; -moz-appearance: textfield; }
+        .qty input::-webkit-inner-spin-button { appearance: none; }
+        .none { padding: 1.4rem; background: var(--mist); margin-bottom: 2rem; }
+
+        /* Hoja de pedido */
+        .order { position: sticky; top: 98px; background: var(--navy); color: #fff; padding: 1.7rem 1.5rem 1.5rem; max-height: calc(100vh - 116px); overflow: auto; -webkit-mask: radial-gradient(circle 6px at 10px 0, #0000 97%, #000) 0 0 / 20px 100%; mask: radial-gradient(circle 6px at 10px 0, #0000 97%, #000) 0 0 / 20px 100%; }
+        .order :focus-visible { outline-color: #FFB46B; }
+        .order h2 { font-size: 1.6rem; }
+        .order .empty { margin: 0.7rem 0 1.2rem; color: #C9D2F0; }
+        .lines { list-style: none; margin: 0.9rem 0 1.1rem; }
+        .lines li { display: grid; grid-template-columns: 1fr auto 44px; align-items: center; gap: 0.5rem; border-bottom: 1px solid #44508A; min-height: 48px; line-height: 1.25; }
+        .lines span:nth-child(2) { font-weight: 700; font-variant-numeric: tabular-nums; }
+        .lines button { height: 44px; background: none; border: 0; color: #C9D2F0; cursor: pointer; font-size: 1rem; }
+        .lines button:hover { color: #fff; }
+        .order label { display: block; font-size: 0.92rem; font-weight: 550; margin: 0.8rem 0 0.3rem; }
+        .order input { width: 100%; height: 46px; padding: 0 0.8rem; font: 400 1rem 'Archivo', Arial, sans-serif; color: var(--navy); background: #fff; border: 0; border-radius: 4px; }
+        .add { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; }
+        .add button { border: 1.5px solid #fff; background: none; color: #fff; font: 600 0.95rem 'Archivo', Arial, sans-serif; padding: 0 0.9rem; border-radius: 4px; cursor: pointer; }
+        .add button:hover { background: #fff; color: var(--navy); }
+        .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+        .send { position: sticky; bottom: -1.5rem; background: var(--navy); padding: 1.1rem 0 0.7rem; }
+        .order .btn { width: 100%; }
+        .order .btn.alt { border-color: #fff; color: #fff; }
+        .order .btn.alt:hover { background: #fff; color: var(--navy); }
+        .msg { color: #FFC58F; font-weight: 550; margin-bottom: 0.7rem; }
+        .msg:empty { display: none; }
+        .order .note { font-size: 0.86rem; color: #C9D2F0; margin-top: 0.9rem; }
+
+        .how { background: var(--mist); padding: 4.5rem 0; }
+        .how ol { list-style: none; counter-reset: n; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 2.4rem; }
+        .how li { counter-increment: n; border-top: 3px solid var(--navy); padding: 1.6rem 1.8rem 0 0; position: relative; color: var(--soft); }
+        .how li::before { content: counter(n); position: absolute; top: -19px; left: 0; width: 36px; height: 36px; display: grid; place-items: center; background: var(--orange); color: var(--navy); font-weight: 750; border-radius: 4px; }
+        .how li b { display: block; color: var(--navy); font-size: 1.15rem; margin: 0.4rem 0 0.2rem; }
+
+        .firm { padding: 4.5rem 0; }
+        .firm .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 3rem; }
+        .firm p { color: var(--soft); margin-top: 0.9rem; }
+        .firm dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+        .firm dl div { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+        .firm dt { font-size: 0.9rem; color: var(--soft); }
+        .firm dd { font-weight: 600; overflow-wrap: anywhere; }
+
+        footer { background: var(--navy); color: #C9D2F0; padding: 1.8rem 0; font-size: 0.92rem; }
+        .bar { display: none; }
+
+        @media (max-width: 1180px) {
+            .shop > .wrap { grid-template-columns: minmax(0, 1fr) 330px; gap: 2rem; }
+            .cats { grid-column: 1 / -1; position: static; display: flex; flex-wrap: wrap; gap: 0 1.6rem; border-bottom: 1px solid var(--line); }
+            .cat ul { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 820px) {
+            html { scroll-padding-top: 16px; }
+            body { padding-bottom: 72px; }
+            header { position: static; }
+            header .wrap { flex-wrap: wrap; gap: 0.4rem 1.4rem; padding: 0.8rem 0; }
+            .brand { width: 100%; }
+            header .btn { display: none; }
+            nav { gap: 1.4rem; } nav a { padding: 0.5rem 0; }
+            .hero .wrap { grid-template-columns: 1fr; gap: 0; }
+            .hero-text { padding: 2.4rem 0 0; }
+            .hero p { font-size: 1.08rem; margin: 1rem 0 1.5rem; }
+            .shop { padding: 3rem 0; }
+            .shop > .wrap, .firm .wrap, .firm dl { grid-template-columns: minmax(0, 1fr); }
+            .order { position: relative; top: 0; max-height: none; }
+            .how ol { grid-template-columns: 1fr; margin-left: 17px; }
+            .how li { border-top: 0; border-left: 3px solid var(--navy); padding: 0 0 1.8rem 2.2rem; }
+            .how li::before { top: 0; left: -19px; }
+            .how li:last-child { border-color: transparent; padding-bottom: 0; }
+            .how li b { margin-top: 0; padding-top: 0.3rem; }
+            .bar { display: flex; position: fixed; inset: auto 0 0; z-index: 30; background: #fff; border-top: 1px solid var(--line); padding: 10px 4%; }
+            .bar .btn { width: 100%; }
+        }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <a class="brand" href="#inicio"><img src="img/geostar_emblema.webp" alt=""><span><b>GeoStar Suministros</b><span>GEOSTAR INGENIERÍA S.A.S.</span></span></a>
+            <nav aria-label="Principal"><a href="#productos">Productos</a><a href="#comprar">Cómo comprar</a><a href="#empresa">Empresa</a></nav>
+            <a class="btn go" href="#pedido">Ver pedido <span class="count"></span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="wrap">
+                <div class="hero-text">
+                    <h1>Arme un solo pedido para toda su oficina</h1>
+                    <p>Cómputo, papelería, mobiliario, aseo y cafetería para entidades públicas y empresas. Elija los productos y le enviamos la cotización.</p>
+                    <div class="search" role="search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input id="q" type="search" placeholder="Busque un producto" aria-label="Busque un producto" autocomplete="off"></div>
+                </div>
+                <svg class="art" viewBox="-12 2 684 512" role="img" aria-label="Estibas con cajas, archivador, resmas de papel y un escritorio con computador"><polygon points="330.0,110.0 667.7,305.0 330.0,500.0 -7.7,305.0" fill="#DDE8F3" /><polyline points="330.0,110.0 -7.7,305.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="330.0,110.0 667.7,305.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="386.3,142.5 48.5,337.5" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="273.7,142.5 611.5,337.5" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="442.6,175.0 104.8,370.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="217.4,175.0 555.2,370.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="498.9,207.5 161.1,402.5" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="161.1,207.5 498.9,402.5" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="555.2,240.0 217.4,435.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="104.8,240.0 442.6,435.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="611.5,272.5 273.7,467.5" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="48.5,272.5 386.3,467.5" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="667.7,305.0 330.0,500.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polyline points="-7.7,305.0 330.0,500.0" fill="none" stroke="#C9D9E8" stroke-width="1"/><polygon points="200.1,215.0 212.2,222.0 212.2,214.0 200.1,207.0" fill="#26297A" /><polygon points="342.1,147.0 212.2,222.0 212.2,214.0 342.1,139.0" fill="#141F52" /><polygon points="330.0,132.0 342.1,139.0 212.2,214.0 200.1,207.0" fill="#3A3F9A" /><polygon points="267.6,254.0 279.8,261.0 279.8,253.0 267.6,246.0" fill="#26297A" /><polygon points="409.7,186.0 279.8,261.0 279.8,253.0 409.7,178.0" fill="#141F52" /><polygon points="397.5,171.0 409.7,178.0 279.8,253.0 267.6,246.0" fill="#3A3F9A" /><polygon points="335.2,293.0 347.3,300.0 347.3,292.0 335.2,285.0" fill="#26297A" /><polygon points="477.2,225.0 347.3,300.0 347.3,292.0 477.2,217.0" fill="#141F52" /><polygon points="465.1,210.0 477.2,217.0 347.3,292.0 335.2,285.0" fill="#3A3F9A" /><polygon points="200.1,207.0 347.3,292.0 347.3,286.0 200.1,201.0" fill="#1C93DE" /><polygon points="477.2,217.0 347.3,292.0 347.3,286.0 477.2,211.0" fill="#0A6BB0" /><polygon points="330.0,126.0 477.2,211.0 347.3,286.0 200.1,201.0" fill="#4DB4F0" /><polygon points="271.1,164.0 338.7,203.0 338.7,141.0 271.1,102.0" fill="#D3A873" /><polygon points="397.5,169.0 338.7,203.0 338.7,141.0 397.5,107.0" fill="#B98C55" /><polygon points="330.0,68.0 397.5,107.0 338.7,141.0 271.1,102.0" fill="#E9C79B" /><polygon points="304.9,82.5 372.4,121.5 363.8,126.5 296.2,87.5" fill="#F6E3C8" /><polygon points="372.4,121.5 363.8,126.5 363.8,142.5 372.4,137.5" fill="#F6E3C8" /><polygon points="281.5,158.0 307.5,173.0 307.5,153.0 281.5,138.0" fill="#fff" /><polyline points="285.8,146.5 303.2,156.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="285.8,153.5 297.1,160.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="342.1,205.0 409.7,244.0 409.7,182.0 342.1,143.0" fill="#F7740C" /><polygon points="468.6,210.0 409.7,244.0 409.7,182.0 468.6,148.0" fill="#D95F00" /><polygon points="401.0,109.0 468.6,148.0 409.7,182.0 342.1,143.0" fill="#FF9A3D" /><polygon points="375.9,123.5 443.4,162.5 434.8,167.5 367.2,128.5" fill="#FFD2A6" /><polygon points="443.4,162.5 434.8,167.5 434.8,183.5 443.4,178.5" fill="#FFD2A6" /><polygon points="352.5,199.0 378.5,214.0 378.5,194.0 352.5,179.0" fill="#fff" /><polyline points="356.8,187.5 374.2,197.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="356.8,194.5 368.1,201.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="208.8,200.0 276.3,239.0 276.3,177.0 208.8,138.0" fill="#1C93DE" /><polygon points="335.2,205.0 276.3,239.0 276.3,177.0 335.2,143.0" fill="#0A6BB0" /><polygon points="267.6,104.0 335.2,143.0 276.3,177.0 208.8,138.0" fill="#4DB4F0" /><polygon points="242.5,118.5 310.1,157.5 301.4,162.5 233.9,123.5" fill="#BFE3FA" /><polygon points="310.1,157.5 301.4,162.5 301.4,178.5 310.1,173.5" fill="#BFE3FA" /><polygon points="219.1,194.0 245.1,209.0 245.1,189.0 219.1,174.0" fill="#fff" /><polyline points="223.5,182.5 240.8,192.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="223.5,189.5 234.7,196.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="279.8,241.0 347.3,280.0 347.3,218.0 279.8,179.0" fill="#D3A873" /><polygon points="406.2,246.0 347.3,280.0 347.3,218.0 406.2,184.0" fill="#B98C55" /><polygon points="338.7,145.0 406.2,184.0 347.3,218.0 279.8,179.0" fill="#E9C79B" /><polygon points="313.5,159.5 381.1,198.5 372.4,203.5 304.9,164.5" fill="#F6E3C8" /><polygon points="381.1,198.5 372.4,203.5 372.4,219.5 381.1,214.5" fill="#F6E3C8" /><polygon points="290.2,235.0 316.1,250.0 316.1,230.0 290.2,215.0" fill="#fff" /><polyline points="294.5,223.5 311.8,233.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="294.5,230.5 305.8,237.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="271.1,102.0 338.7,141.0 338.7,87.0 271.1,48.0" fill="#26297A" /><polygon points="397.5,107.0 338.7,141.0 338.7,87.0 397.5,53.0" fill="#141F52" /><polygon points="330.0,14.0 397.5,53.0 338.7,87.0 271.1,48.0" fill="#3A3F9A" /><polygon points="304.9,28.5 372.4,67.5 363.8,72.5 296.2,33.5" fill="#8E93DB" /><polygon points="372.4,67.5 363.8,72.5 363.8,88.5 372.4,83.5" fill="#8E93DB" /><polygon points="281.5,96.0 307.5,111.0 307.5,91.0 281.5,76.0" fill="#fff" /><polyline points="285.8,84.5 303.2,94.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="285.8,91.5 297.1,98.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="345.6,141.0 406.2,176.0 406.2,130.0 345.6,95.0" fill="#D3A873" /><polygon points="458.2,146.0 406.2,176.0 406.2,130.0 458.2,100.0" fill="#B98C55" /><polygon points="397.5,65.0 458.2,100.0 406.2,130.0 345.6,95.0" fill="#E9C79B" /><polygon points="375.9,77.5 436.5,112.5 427.9,117.5 367.2,82.5" fill="#F6E3C8" /><polygon points="436.5,112.5 427.9,117.5 427.9,133.5 436.5,128.5" fill="#F6E3C8" /><polygon points="356.0,135.0 382.0,150.0 382.0,130.0 356.0,115.0" fill="#fff" /><polyline points="360.3,123.5 377.6,133.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="360.3,130.5 371.6,137.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="219.1,138.0 279.8,173.0 279.8,129.0 219.1,94.0" fill="#F7740C" /><polygon points="333.5,142.0 279.8,173.0 279.8,129.0 333.5,98.0" fill="#D95F00" /><polygon points="272.8,63.0 333.5,98.0 279.8,129.0 219.1,94.0" fill="#FF9A3D" /><polygon points="250.3,76.0 310.9,111.0 302.3,116.0 241.7,81.0" fill="#FFD2A6" /><polygon points="310.9,111.0 302.3,116.0 302.3,132.0 310.9,127.0" fill="#FFD2A6" /><polygon points="229.5,132.0 255.5,147.0 255.5,127.0 229.5,112.0" fill="#fff" /><polyline points="233.9,120.5 251.2,130.5" fill="none" stroke="#141F52" stroke-width="2"/><polyline points="233.9,127.5 245.1,134.0" fill="none" stroke="#141F52" stroke-width="2"/><polygon points="456.4,277.0 511.9,309.0 511.9,159.0 456.4,127.0" fill="#DCE6F1" /><polygon points="567.3,277.0 511.9,309.0 511.9,159.0 567.3,127.0" fill="#C3D2E3" /><polygon points="511.9,95.0 567.3,127.0 511.9,159.0 456.4,127.0" fill="#FFFFFF" /><polyline points="456.4,267.0 511.9,299.0 511.9,261.0 456.4,229.0 456.4,267.0" fill="none" stroke="#8FA6BF" stroke-width="1.4"/><polyline points="474.6,251.5 493.7,262.5" fill="none" stroke="#141F52" stroke-width="3.5"/><polyline points="456.4,221.0 511.9,253.0 511.9,215.0 456.4,183.0 456.4,221.0" fill="none" stroke="#8FA6BF" stroke-width="1.4"/><polyline points="474.6,205.5 493.7,216.5" fill="none" stroke="#141F52" stroke-width="3.5"/><polyline points="456.4,175.0 511.9,207.0 511.9,169.0 456.4,137.0 456.4,175.0" fill="none" stroke="#8FA6BF" stroke-width="1.4"/><polyline points="474.6,159.5 493.7,170.5" fill="none" stroke="#141F52" stroke-width="3.5"/><polygon points="111.8,266.0 174.1,302.0 174.1,290.0 111.8,254.0" fill="#1C93DE" /><polygon points="219.1,276.0 174.1,302.0 174.1,290.0 219.1,264.0" fill="#0A6BB0" /><polygon points="156.8,228.0 219.1,264.0 174.1,290.0 111.8,254.0" fill="#4DB4F0" /><polygon points="111.8,253.0 174.1,289.0 174.1,277.0 111.8,241.0" fill="#DCE6F1" /><polygon points="219.1,263.0 174.1,289.0 174.1,277.0 219.1,251.0" fill="#C3D2E3" /><polygon points="156.8,215.0 219.1,251.0 174.1,277.0 111.8,241.0" fill="#FFFFFF" /><polygon points="111.8,240.0 174.1,276.0 174.1,264.0 111.8,228.0" fill="#1C93DE" /><polygon points="219.1,250.0 174.1,276.0 174.1,264.0 219.1,238.0" fill="#0A6BB0" /><polygon points="156.8,202.0 219.1,238.0 174.1,264.0 111.8,228.0" fill="#4DB4F0" /><polygon points="111.8,227.0 174.1,263.0 174.1,251.0 111.8,215.0" fill="#DCE6F1" /><polygon points="219.1,237.0 174.1,263.0 174.1,251.0 219.1,225.0" fill="#C3D2E3" /><polygon points="156.8,189.0 219.1,225.0 174.1,251.0 111.8,215.0" fill="#FFFFFF" /><polygon points="111.8,214.0 174.1,250.0 174.1,238.0 111.8,202.0" fill="#1C93DE" /><polygon points="219.1,224.0 174.1,250.0 174.1,238.0 219.1,212.0" fill="#0A6BB0" /><polygon points="156.8,176.0 219.1,212.0 174.1,238.0 111.8,202.0" fill="#4DB4F0" /><polygon points="111.8,201.0 174.1,237.0 174.1,225.0 111.8,189.0" fill="#DCE6F1" /><polygon points="219.1,211.0 174.1,237.0 174.1,225.0 219.1,199.0" fill="#C3D2E3" /><polygon points="156.8,163.0 219.1,199.0 174.1,225.0 111.8,189.0" fill="#FFFFFF" /><polygon points="272.0,313.5 278.0,317.0 278.0,255.0 272.0,251.5" fill="#26297A" /><polygon points="284.1,313.5 278.0,317.0 278.0,255.0 284.1,251.5" fill="#141F52" /><polygon points="278.0,248.0 284.1,251.5 278.0,255.0 272.0,251.5" fill="#3A3F9A" /><polygon points="403.6,389.5 409.7,393.0 409.7,331.0 403.6,327.5" fill="#26297A" /><polygon points="415.7,389.5 409.7,393.0 409.7,331.0 415.7,327.5" fill="#141F52" /><polygon points="409.7,324.0 415.7,327.5 409.7,331.0 403.6,327.5" fill="#3A3F9A" /><polygon points="204.4,352.5 210.5,356.0 210.5,294.0 204.4,290.5" fill="#26297A" /><polygon points="216.6,352.5 210.5,356.0 210.5,294.0 216.6,290.5" fill="#141F52" /><polygon points="210.5,287.0 216.6,290.5 210.5,294.0 204.4,290.5" fill="#3A3F9A" /><polygon points="336.1,428.5 342.1,432.0 342.1,370.0 336.1,366.5" fill="#26297A" /><polygon points="348.2,428.5 342.1,432.0 342.1,370.0 348.2,366.5" fill="#141F52" /><polygon points="342.1,363.0 348.2,366.5 342.1,370.0 336.1,366.5" fill="#3A3F9A" /><polygon points="196.6,289.0 345.6,375.0 345.6,368.0 196.6,282.0" fill="#F7740C" /><polygon points="427.0,328.0 345.6,375.0 345.6,368.0 427.0,321.0" fill="#D95F00" /><polygon points="278.0,235.0 427.0,321.0 345.6,368.0 196.6,282.0" fill="#FF9A3D" /><polygon points="300.6,294.0 330.0,311.0 330.0,309.0 300.6,292.0" fill="#26297A" /><polygon points="347.3,301.0 330.0,311.0 330.0,309.0 347.3,299.0" fill="#141F52" /><polygon points="317.9,282.0 347.3,299.0 330.0,309.0 300.6,292.0" fill="#3A3F9A" /><polygon points="318.7,295.5 323.9,298.5 323.9,282.5 318.7,279.5" fill="#26297A" /><polygon points="329.1,295.5 323.9,298.5 323.9,282.5 329.1,279.5" fill="#141F52" /><polygon points="323.9,276.5 329.1,279.5 323.9,282.5 318.7,279.5" fill="#3A3F9A" /><polygon points="278.0,258.0 368.1,310.0 368.1,248.0 278.0,196.0" fill="#26297A" /><polygon points="373.3,307.0 368.1,310.0 368.1,248.0 373.3,245.0" fill="#141F52" /><polygon points="283.2,193.0 373.3,245.0 368.1,248.0 278.0,196.0" fill="#3A3F9A" /><polygon points="282.4,254.5 363.8,301.5 363.8,250.5 282.4,203.5" fill="#4DB4F0" /><polygon points="282.4,254.5 319.6,276.0 352.5,244.0 282.4,203.5" fill="#7CCBF7" /><polygon points="255.5,302.0 312.7,335.0 312.7,332.0 255.5,299.0" fill="#DCE6F1" /><polygon points="330.0,325.0 312.7,335.0 312.7,332.0 330.0,322.0" fill="#C3D2E3" /><polygon points="272.8,289.0 330.0,322.0 312.7,332.0 255.5,299.0" fill="#FFFFFF" /><polygon points="326.5,339.0 336.9,345.0 336.9,342.0 326.5,336.0" fill="#DCE6F1" /><polygon points="349.1,338.0 336.9,345.0 336.9,342.0 349.1,335.0" fill="#C3D2E3" /><polygon points="338.7,329.0 349.1,335.0 336.9,342.0 326.5,336.0" fill="#FFFFFF" /></svg>
+            </div>
+        </section>
+
+        <section class="shop" id="productos">
+            <div class="wrap">
+                <div class="shop-head"><h2>Productos</h2><p>Elija de la lista y ajuste las cantidades. Si necesita otro producto, escríbalo en la hoja de pedido.</p></div>
+                <ul class="cats" aria-label="Categorías"><li><a href="#computo"><i class="fas fa-laptop" aria-hidden="true"></i>Cómputo y electrónica</a></li><li><a href="#papeleria"><i class="fas fa-paperclip" aria-hidden="true"></i>Papelería</a></li><li><a href="#mobiliario"><i class="fas fa-chair" aria-hidden="true"></i>Mobiliario</a></li><li><a href="#aseo"><i class="fas fa-pump-soap" aria-hidden="true"></i>Aseo</a></li><li><a href="#cafeteria"><i class="fas fa-mug-hot" aria-hidden="true"></i>Cafetería</a></li><li><a href="#topografia"><i class="fas fa-ruler-combined" aria-hidden="true"></i>Topografía y medición</a></li></ul>
+                <div id="list"><p class="none" id="none" role="status" hidden></p><section class="cat" id="computo"><h3><i class="fas fa-laptop" aria-hidden="true"></i>Cómputo y electrónica</h3><ul><li class="item" data-n="Computador portátil" data-u="unidad"><span class="name">Computador portátil<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Computador portátil" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Computador portátil" hidden><button type="button" class="more" aria-label="Agregar Computador portátil">Agregar</button></span></li><li class="item" data-n="Computador de escritorio" data-u="unidad"><span class="name">Computador de escritorio<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Computador de escritorio" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Computador de escritorio" hidden><button type="button" class="more" aria-label="Agregar Computador de escritorio">Agregar</button></span></li><li class="item" data-n="Monitor" data-u="unidad"><span class="name">Monitor<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Monitor" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Monitor" hidden><button type="button" class="more" aria-label="Agregar Monitor">Agregar</button></span></li><li class="item" data-n="Impresora multifuncional" data-u="unidad"><span class="name">Impresora multifuncional<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Impresora multifuncional" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Impresora multifuncional" hidden><button type="button" class="more" aria-label="Agregar Impresora multifuncional">Agregar</button></span></li><li class="item" data-n="Escáner" data-u="unidad"><span class="name">Escáner<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Escáner" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Escáner" hidden><button type="button" class="more" aria-label="Agregar Escáner">Agregar</button></span></li><li class="item" data-n="Tóner o cartucho" data-u="unidad"><span class="name">Tóner o cartucho<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Tóner o cartucho" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Tóner o cartucho" hidden><button type="button" class="more" aria-label="Agregar Tóner o cartucho">Agregar</button></span></li><li class="item" data-n="UPS" data-u="unidad"><span class="name">UPS<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar UPS" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de UPS" hidden><button type="button" class="more" aria-label="Agregar UPS">Agregar</button></span></li><li class="item" data-n="Cable de red" data-u="metro"><span class="name">Cable de red<small>por metro</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Cable de red" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Cable de red" hidden><button type="button" class="more" aria-label="Agregar Cable de red">Agregar</button></span></li></ul></section><section class="cat" id="papeleria"><h3><i class="fas fa-paperclip" aria-hidden="true"></i>Papelería</h3><ul><li class="item" data-n="Papel carta" data-u="resma"><span class="name">Papel carta<small>por resma</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Papel carta" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Papel carta" hidden><button type="button" class="more" aria-label="Agregar Papel carta">Agregar</button></span></li><li class="item" data-n="Papel oficio" data-u="resma"><span class="name">Papel oficio<small>por resma</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Papel oficio" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Papel oficio" hidden><button type="button" class="more" aria-label="Agregar Papel oficio">Agregar</button></span></li><li class="item" data-n="Bolígrafos" data-u="caja"><span class="name">Bolígrafos<small>por caja</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Bolígrafos" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Bolígrafos" hidden><button type="button" class="more" aria-label="Agregar Bolígrafos">Agregar</button></span></li><li class="item" data-n="Marcadores" data-u="caja"><span class="name">Marcadores<small>por caja</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Marcadores" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Marcadores" hidden><button type="button" class="more" aria-label="Agregar Marcadores">Agregar</button></span></li><li class="item" data-n="Carpetas" data-u="paquete"><span class="name">Carpetas<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Carpetas" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Carpetas" hidden><button type="button" class="more" aria-label="Agregar Carpetas">Agregar</button></span></li><li class="item" data-n="Cuadernos" data-u="unidad"><span class="name">Cuadernos<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Cuadernos" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Cuadernos" hidden><button type="button" class="more" aria-label="Agregar Cuadernos">Agregar</button></span></li><li class="item" data-n="Sobres" data-u="paquete"><span class="name">Sobres<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Sobres" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Sobres" hidden><button type="button" class="more" aria-label="Agregar Sobres">Agregar</button></span></li><li class="item" data-n="Impresos a la medida" data-u="unidad"><span class="name">Impresos a la medida<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Impresos a la medida" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Impresos a la medida" hidden><button type="button" class="more" aria-label="Agregar Impresos a la medida">Agregar</button></span></li></ul></section><section class="cat" id="mobiliario"><h3><i class="fas fa-chair" aria-hidden="true"></i>Mobiliario</h3><ul><li class="item" data-n="Silla ergonómica" data-u="unidad"><span class="name">Silla ergonómica<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Silla ergonómica" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Silla ergonómica" hidden><button type="button" class="more" aria-label="Agregar Silla ergonómica">Agregar</button></span></li><li class="item" data-n="Escritorio" data-u="unidad"><span class="name">Escritorio<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Escritorio" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Escritorio" hidden><button type="button" class="more" aria-label="Agregar Escritorio">Agregar</button></span></li><li class="item" data-n="Mesa de reuniones" data-u="unidad"><span class="name">Mesa de reuniones<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Mesa de reuniones" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Mesa de reuniones" hidden><button type="button" class="more" aria-label="Agregar Mesa de reuniones">Agregar</button></span></li><li class="item" data-n="Archivador" data-u="unidad"><span class="name">Archivador<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Archivador" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Archivador" hidden><button type="button" class="more" aria-label="Agregar Archivador">Agregar</button></span></li><li class="item" data-n="Casillero" data-u="unidad"><span class="name">Casillero<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Casillero" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Casillero" hidden><button type="button" class="more" aria-label="Agregar Casillero">Agregar</button></span></li><li class="item" data-n="Tablero acrílico" data-u="unidad"><span class="name">Tablero acrílico<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Tablero acrílico" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Tablero acrílico" hidden><button type="button" class="more" aria-label="Agregar Tablero acrílico">Agregar</button></span></li><li class="item" data-n="Pupitre" data-u="unidad"><span class="name">Pupitre<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Pupitre" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Pupitre" hidden><button type="button" class="more" aria-label="Agregar Pupitre">Agregar</button></span></li><li class="item" data-n="División de oficina" data-u="unidad"><span class="name">División de oficina<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar División de oficina" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de División de oficina" hidden><button type="button" class="more" aria-label="Agregar División de oficina">Agregar</button></span></li></ul></section><section class="cat" id="aseo"><h3><i class="fas fa-pump-soap" aria-hidden="true"></i>Aseo</h3><ul><li class="item" data-n="Detergente" data-u="unidad"><span class="name">Detergente<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Detergente" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Detergente" hidden><button type="button" class="more" aria-label="Agregar Detergente">Agregar</button></span></li><li class="item" data-n="Blanqueador" data-u="galón"><span class="name">Blanqueador<small>por galón</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Blanqueador" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Blanqueador" hidden><button type="button" class="more" aria-label="Agregar Blanqueador">Agregar</button></span></li><li class="item" data-n="Jabón para manos" data-u="galón"><span class="name">Jabón para manos<small>por galón</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Jabón para manos" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Jabón para manos" hidden><button type="button" class="more" aria-label="Agregar Jabón para manos">Agregar</button></span></li><li class="item" data-n="Papel higiénico" data-u="paquete"><span class="name">Papel higiénico<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Papel higiénico" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Papel higiénico" hidden><button type="button" class="more" aria-label="Agregar Papel higiénico">Agregar</button></span></li><li class="item" data-n="Toallas de manos" data-u="paquete"><span class="name">Toallas de manos<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Toallas de manos" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Toallas de manos" hidden><button type="button" class="more" aria-label="Agregar Toallas de manos">Agregar</button></span></li><li class="item" data-n="Bolsas para basura" data-u="paquete"><span class="name">Bolsas para basura<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Bolsas para basura" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Bolsas para basura" hidden><button type="button" class="more" aria-label="Agregar Bolsas para basura">Agregar</button></span></li><li class="item" data-n="Ambientador" data-u="unidad"><span class="name">Ambientador<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Ambientador" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Ambientador" hidden><button type="button" class="more" aria-label="Agregar Ambientador">Agregar</button></span></li><li class="item" data-n="Escoba y trapero" data-u="unidad"><span class="name">Escoba y trapero<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Escoba y trapero" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Escoba y trapero" hidden><button type="button" class="more" aria-label="Agregar Escoba y trapero">Agregar</button></span></li></ul></section><section class="cat" id="cafeteria"><h3><i class="fas fa-mug-hot" aria-hidden="true"></i>Cafetería</h3><ul><li class="item" data-n="Café" data-u="libra"><span class="name">Café<small>por libra</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Café" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Café" hidden><button type="button" class="more" aria-label="Agregar Café">Agregar</button></span></li><li class="item" data-n="Azúcar" data-u="paquete"><span class="name">Azúcar<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Azúcar" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Azúcar" hidden><button type="button" class="more" aria-label="Agregar Azúcar">Agregar</button></span></li><li class="item" data-n="Vasos desechables" data-u="paquete"><span class="name">Vasos desechables<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Vasos desechables" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Vasos desechables" hidden><button type="button" class="more" aria-label="Agregar Vasos desechables">Agregar</button></span></li><li class="item" data-n="Servilletas" data-u="paquete"><span class="name">Servilletas<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Servilletas" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Servilletas" hidden><button type="button" class="more" aria-label="Agregar Servilletas">Agregar</button></span></li><li class="item" data-n="Mezcladores" data-u="paquete"><span class="name">Mezcladores<small>por paquete</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Mezcladores" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Mezcladores" hidden><button type="button" class="more" aria-label="Agregar Mezcladores">Agregar</button></span></li><li class="item" data-n="Termo para café" data-u="unidad"><span class="name">Termo para café<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Termo para café" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Termo para café" hidden><button type="button" class="more" aria-label="Agregar Termo para café">Agregar</button></span></li></ul></section><section class="cat" id="topografia"><h3><i class="fas fa-ruler-combined" aria-hidden="true"></i>Topografía y medición</h3><ul><li class="item" data-n="Receptor GNSS" data-u="unidad"><span class="name">Receptor GNSS<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Receptor GNSS" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Receptor GNSS" hidden><button type="button" class="more" aria-label="Agregar Receptor GNSS">Agregar</button></span></li><li class="item" data-n="Estación total" data-u="unidad"><span class="name">Estación total<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Estación total" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Estación total" hidden><button type="button" class="more" aria-label="Agregar Estación total">Agregar</button></span></li><li class="item" data-n="Nivel de precisión" data-u="unidad"><span class="name">Nivel de precisión<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Nivel de precisión" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Nivel de precisión" hidden><button type="button" class="more" aria-label="Agregar Nivel de precisión">Agregar</button></span></li><li class="item" data-n="Trípode" data-u="unidad"><span class="name">Trípode<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Trípode" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Trípode" hidden><button type="button" class="more" aria-label="Agregar Trípode">Agregar</button></span></li><li class="item" data-n="Bastón y prisma" data-u="unidad"><span class="name">Bastón y prisma<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Bastón y prisma" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Bastón y prisma" hidden><button type="button" class="more" aria-label="Agregar Bastón y prisma">Agregar</button></span></li><li class="item" data-n="Dron" data-u="unidad"><span class="name">Dron<small>por unidad</small></span><span class="qty"><button type="button" class="less" aria-label="Quitar Dron" hidden>−</button><input type="number" min="0" max="99999" inputmode="numeric" value="0" aria-label="Cantidad de Dron" hidden><button type="button" class="more" aria-label="Agregar Dron">Agregar</button></span></li></ul></section></div>
+                <form class="order" id="pedido" novalidate>
+                    <h2>Su pedido</h2>
+                    <p class="empty" id="empty">Agregue productos de la lista y aparecerán aquí con su cantidad.</p>
+                    <ul class="lines" id="lines" aria-live="polite" hidden></ul>
+                    <label for="otro">¿Necesita otro producto?</label>
+                    <div class="add"><input id="otro" placeholder="Ej.: 5 extintores" autocomplete="off"><button type="button" id="addotro">Agregar</button></div>
+                    <label for="entidad">Entidad o empresa</label><input id="entidad" autocomplete="organization">
+                    <div class="pair"><div><label for="nombre">Su nombre</label><input id="nombre" autocomplete="name"></div><div><label for="ciudad">Ciudad de entrega</label><input id="ciudad" autocomplete="address-level2"></div></div>
+                    <div class="send"><p class="msg" id="msg" role="alert"></p><button class="btn go" type="submit"><i class="fab fa-whatsapp" aria-hidden="true"></i>Cotizar por WhatsApp</button></div>
+                    <button class="btn alt" type="button" id="mail">Cotizar por correo</button>
+                    <p class="note">Podrá revisar el mensaje antes de enviarlo. Precios, marcas y disponibilidad se confirman en la cotización.</p>
+                </form>
+            </div>
+        </section>
+
+        <section class="how" id="comprar">
+            <div class="wrap">
+                <h2>Cómo comprar</h2>
+                <ol>
+                    <li><b>Envíe el pedido</b>Con cantidades, especificaciones y ciudad de entrega.</li>
+                    <li><b>Reciba la cotización</b>Con precios, impuestos, garantía y plazo de entrega.</li>
+                    <li><b>Apruebe la compra</b>Con orden de compra o contrato.</li>
+                    <li><b>Reciba los productos</b>En el lugar y el plazo acordados.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="firm" id="empresa">
+            <div class="wrap">
+                <div><h2>Datos para su proceso de compra</h2><p>Úselos en estudios de mercado, invitaciones a cotizar y órdenes de compra.</p></div>
+                <dl>
+                    <div><dt>Razón social</dt><dd>GEOSTAR INGENIERÍA S.A.S.</dd></div>
+                    <div><dt>NIT</dt><dd>902.035.038-2</dd></div>
+                    <div><dt>Actividad de suministro</dt><dd>CIIU 4690, comercio al por mayor no especializado</dd></div>
+                    <div><dt>Dirección</dt><dd>Carrera 38 No. 59-20, Oficina 304, Bogotá D.C.</dd></div>
+                    <div><dt>Correo</dt><dd><a href="mailto:contacto@geostar.com.co">contacto@geostar.com.co</a></dd></div>
+                    <div><dt>WhatsApp</dt><dd><a href="https://wa.me/573124033751" target="_blank" rel="noopener">312 403 3751</a></dd></div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer><div class="wrap">© 2026 GEOSTAR INGENIERÍA S.A.S. Todos los derechos reservados.</div></footer>
+    <div class="bar"><a class="btn go" href="#pedido">Ver pedido <span class="count"></span></a></div>
+
+    <script>
+    (function () {
+        var $ = function (i) { return document.getElementById(i); }, KEY = 'geostar-pedido';
+        var items = [].slice.call(document.querySelectorAll('.item')), order = {}, extra = [];
+        try { var s = JSON.parse(localStorage.getItem(KEY)); if (s) { order = s.o || {}; extra = s.x || []; } } catch (e) {}
+        function norm(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+        function units(n, u) { return n + ' ' + (n === 1 ? u : /[aeiouáéíóú]$/.test(u) ? u + 's' : u === 'galón' ? 'galones' : u + 'es'); }
+        function row(name, qty, remove) {
+            var li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span'), x = document.createElement('button');
+            a.textContent = name; b.textContent = qty; x.type = 'button'; x.setAttribute('aria-label', 'Quitar ' + name + ' del pedido');
+            x.innerHTML = '<i class="fas fa-xmark" aria-hidden="true"></i>'; x.addEventListener('click', remove);
+            li.append(a, b, x); $('lines').appendChild(li);
+        }
+        function draw() {
+            var n = 0; $('lines').textContent = '';
+            items.forEach(function (el) {
+                var k = el.dataset.n, q = order[k] || 0, on = q > 0;
+                el.classList.toggle('on', on);
+                el.querySelector('.less').hidden = !on; el.querySelector('input').hidden = !on; el.querySelector('input').value = q;
+                el.querySelector('.more').textContent = on ? '+' : 'Agregar';
+                if (on) { n++; row(k, units(q, el.dataset.u), function () { set(k, 0); }); }
+            });
+            extra.forEach(function (t, i) { n++; row(t, '', function () { extra.splice(i, 1); draw(); }); });
+            $('lines').hidden = !n; $('empty').hidden = !!n;
+            document.querySelectorAll('.count').forEach(function (c) { c.textContent = n ? '(' + n + ')' : ''; });
+            if (n) $('msg').textContent = '';
+            try { localStorage.setItem(KEY, JSON.stringify({ o: order, x: extra })); } catch (e) {}
+        }
+        function set(k, q) { q = Math.max(0, Math.min(99999, Math.floor(q) || 0)); if (q) order[k] = q; else delete order[k]; draw(); }
+        items.forEach(function (el) {
+            var k = el.dataset.n, inp = el.querySelector('input');
+            el.querySelector('.more').addEventListener('click', function () { set(k, (order[k] || 0) + 1); });
+            el.querySelector('.less').addEventListener('click', function () { set(k, (order[k] || 0) - 1); if (!order[k]) el.querySelector('.more').focus(); });
+            inp.addEventListener('change', function () { set(k, inp.value); });
+        });
+        function addExtra() { var t = $('otro').value.trim(); if (t) { extra.push(t); $('otro').value = ''; draw(); } $('otro').focus(); }
+        $('addotro').addEventListener('click', addExtra);
+        $('otro').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); addExtra(); } });
+
+        $('q').addEventListener('input', function () {
+            var t = norm(this.value.trim()), any = false;
+            document.querySelectorAll('.cat').forEach(function (c) {
+                var inCat = norm(c.querySelector('h3').textContent).indexOf(t) >= 0, show = false;
+                c.querySelectorAll('.item').forEach(function (el) { var m = !t || inCat || norm(el.dataset.n).indexOf(t) >= 0; el.hidden = !m; show = show || m; });
+                c.hidden = !show; any = any || show;
+            });
+            $('none').hidden = any;
+            $('none').textContent = any ? '' : '“' + this.value.trim() + '” no está en la lista. Escríbalo en “¿Necesita otro producto?” y lo cotizamos.';
+        });
+        $('q').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); $('productos').scrollIntoView(); } });
+
+        function text() {
+            var pending = $('otro').value.trim(); if (pending) { extra.push(pending); $('otro').value = ''; draw(); }
+            var l = items.filter(function (el) { return order[el.dataset.n]; }).map(function (el) { return '- ' + el.dataset.n + ': ' + units(order[el.dataset.n], el.dataset.u); }).concat(extra.map(function (t) { return '- ' + t; }));
+            if (!l.length) { $('msg').textContent = 'Agregue al menos un producto para pedir la cotización.'; return null; }
+            var t = ['Hola, quiero cotizar este pedido con GeoStar Suministros:', ''].concat(l, ['']);
+            [['entidad', 'Entidad o empresa'], ['nombre', 'Nombre'], ['ciudad', 'Ciudad de entrega']].forEach(function (f) { var v = $(f[0]).value.trim(); if (v) t.push(f[1] + ': ' + v); });
+            return t.join('\n').trim();
+        }
+        $('pedido').addEventListener('submit', function (e) { e.preventDefault(); var t = text(); if (t) window.open('https://wa.me/573124033751?text=' + encodeURIComponent(t), '_blank', 'noopener'); });
+        $('mail').addEventListener('click', function () { var t = text(); if (t) location.href = 'mailto:contacto@geostar.com.co?subject=' + encodeURIComponent('Solicitud de cotización de suministros') + '&body=' + encodeURIComponent(t.replace(/\n/g, '\r\n')); });
+        draw();
+    })();
+    </script>
+</body>
+</html>
